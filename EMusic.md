@@ -1,4 +1,4 @@
-# Music service
+# STEPS
 
 ## App's main goals are presentet in following order:
 
