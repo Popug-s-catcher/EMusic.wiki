@@ -1,4 +1,4 @@
-# STEPS
+# Steps
 
 ## App's main goals are presentet in following order:
 
