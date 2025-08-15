@@ -1,1 +1,1 @@
-Welcome to the EMusic wiki!
+Music service
